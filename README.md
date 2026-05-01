@@ -206,50 +206,6 @@ docker compose exec redis redis-cli keys "*"
 
 ---
 
-# Локальная разработка без Docker
-
-## Backend
-
-Перейти в папку backend:
-
-```powershell
-cd D:\бгуир\Курсач РИС\grade_journal\grade_journal_back
-```
-
-Собрать проект:
-
-```powershell
-mvn clean package -DskipTests
-```
-
-Запустить backend:
-
-```powershell
-java -jar .\target\grade_journal_back-0.0.1-SNAPSHOT.jar
-```
-
-## Frontend
-
-Перейти в папку frontend:
-
-```powershell
-cd D:\бгуир\Курсач РИС\grade_journal\grade_journal_front
-```
-
-Установить зависимости:
-
-```powershell
-npm install
-```
-
-Запустить dev-сервер:
-
-```powershell
-npm run dev
-```
-
----
-
 # Тестирование
 
 Для запуска тестов backend:
